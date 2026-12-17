@@ -1,0 +1,24 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Python / Django
+__pycache__/
+*.pyc
+.venv/
+db.sqlite3
+media/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+
+# Divers
+.DS_Store
+*.log
